@@ -29,6 +29,11 @@
     <Project Path="Tyuiu.MishaginaKS.Sprint6.Task5.V25.Test/Tyuiu.MishaginaKS.Sprint6.Task5.V25.Test.csproj" Id="20adacf8-817f-4712-b73d-6b275fa88a8a" />
     <Project Path="Tyuiu.MishaginaKS.Sprint6.Task5.V25/Tyuiu.MishaginaKS.Sprint6.Task5.V25.csproj" Id="870217bb-80d8-4925-b385-a35717e786a1" />
   </Folder>
+  <Folder Name="/Task 7/">
+    <Project Path="Tyuiu.MishaginaKS.Sprint6.Task7.V5.Lib/Tyuiu.MishaginaKS.Sprint6.Task7.V5.Lib.csproj" Id="313c70ae-4378-4404-b147-773afd04335e" />
+    <Project Path="Tyuiu.MishaginaKS.Sprint6.Task7.V5.Test/Tyuiu.MishaginaKS.Sprint6.Task7.V5.Test.csproj" Id="eb0b3a23-b56d-43c1-8e5c-7d345c80ab5a" />
+    <Project Path="Tyuiu.MishaginaKS.Sprint6.Task7.V5/Tyuiu.MishaginaKS.Sprint6.Task7.V5.csproj" Id="f4d69f94-89b1-4c2f-af59-9c0a415f0a0e" />
+  </Folder>
   <Folder Name="/Task6/">
     <Project Path="Tyuiu.MishaginaKS.Sprint6.Task6.V25.Lib/Tyuiu.MishaginaKS.Sprint6.Task6.V25.Lib.csproj" Id="f5633e22-5d5e-493d-95fe-ff3a6364564b" />
     <Project Path="Tyuiu.MishaginaKS.Sprint6.Task6.V25.Test/Tyuiu.MishaginaKS.Sprint6.Task6.V25.Test.csproj" Id="1fa6aed5-a52f-4b9e-b0c5-b7ccb6c3cef2" />
